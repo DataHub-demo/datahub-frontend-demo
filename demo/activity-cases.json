@@ -1,0 +1,10 @@
+{
+  "demo": true,
+  "issue": "FRONT1-3",
+  "cases": [
+    "Bug label",
+    "Task label",
+    "No matching records",
+    "Keyboard-accessible filters"
+  ]
+}
